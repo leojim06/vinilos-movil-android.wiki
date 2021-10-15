@@ -23,3 +23,6 @@ Agregar aquí u organizar las tareas según milestones
 
 ## Diseño de UX/UI
 Agregar link a diseño
+
+## Reuniones de equipo
+Agregar evidencia de las reuniones
