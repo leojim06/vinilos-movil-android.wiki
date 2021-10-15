@@ -9,8 +9,8 @@ Proyecto para el desarrollo de la aplicación móvil Android VINILOS
 | Juan Pablo Feliciano Báez | jp.feliciano10@uniandes.edu.co |
 | Oscar Javier Jiménez Mejía | o.jimenezm@uniandes.edu.co |
 
-## Etapas de Desarrollo
-* Inception
-* Sprint 1
-* Sprint 2
-* Sprint 3
+## Etapas de desarrollo
+* [Inception](https://github.com/leojim06/vinilos-movil-android/wiki/Inception)
+* [Sprint 1](https://github.com/leojim06/vinilos-movil-android/wiki/Sprint-1)
+* [Sprint 2](https://github.com/leojim06/vinilos-movil-android/wiki/Sprint-2)
+* [Sprint 3](https://github.com/leojim06/vinilos-movil-android/wiki/Sprint-3)
