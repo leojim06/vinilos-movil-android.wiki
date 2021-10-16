@@ -25,9 +25,6 @@
 | HU07 | Crear un álbum | 5 |
 | HU08 | Asociar tracks con un álbum | 3 |
 
-## Puntos de historia de usuario
-Agregar aquí
-
 ## Listado de tareas
 Agregar aquí u organizar las tareas según milestones
 
