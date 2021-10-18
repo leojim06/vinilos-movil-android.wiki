@@ -26,7 +26,7 @@
 | HU08 | Asociar tracks con un álbum | 3 |
 
 ## Listado de tareas
-Agregar aquí u organizar las tareas según milestones
+El listado general de tareas, se encuentra como Issues en el repositorio
 
 ## Diseño de UX/UI
 https://share.proto.io/GYB4Q2/
