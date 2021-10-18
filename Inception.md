@@ -29,7 +29,7 @@
 Agregar aquí u organizar las tareas según milestones
 
 ## Diseño de UX/UI
-Agregar link a diseño
+https://share.proto.io/GYB4Q2/
 
 ## Reuniones de equipo
-Agregar evidencia de las reuniones
+Reunión de planeación: https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/ER_ui5MRSJhPhVIE3AAylDUBUqJ8QtgHRsI2y_yApaNA6w?e=bJPjHL
