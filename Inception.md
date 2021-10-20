@@ -13,6 +13,7 @@
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 
 ## Backlog del producto
+Los puntos de Historia de Usuario manejan la serie Fiboncci
 
 | Id | Nombre | Puntos de HU |
 |----|--------|---------|
