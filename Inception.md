@@ -15,6 +15,8 @@
 ## Backlog del producto
 Los puntos de Historia de Usuario manejan la serie Fiboncci
 
+El cálculo de los PHU se realizaron en [este documento](https://github.com/leojim06/vinilos-movil-android/files/7385253/misw-da-calculovelocidad.xlsx)
+
 | Id | Nombre | Puntos de HU |
 |----|--------|---------|
 | HU01 | Consultar catálogo de álbumes | 3 |
@@ -28,6 +30,7 @@ Los puntos de Historia de Usuario manejan la serie Fiboncci
 
 ## Listado de tareas
 El listado general de tareas, se encuentra como Issues en el repositorio
+
 
 ## Diseño de UX/UI
 https://share.proto.io/GYB4Q2/
