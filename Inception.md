@@ -29,8 +29,36 @@ El cálculo de los PHU se realizaron en [este documento](https://github.com/leoj
 | HU08 | Asociar tracks con un álbum | 3 |
 
 ## Listado de tareas
-El listado general de tareas, se encuentra como Issues en el repositorio
+El listado general de tareas, se encuentra como Issues en el repositorio y se pueden ver en la siguiente tabla
 
+
+<table>
+<thead>
+        <tr>
+            <th>Historia de usuario</th>
+            <th>Mileston</th>
+            <th>Issue</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=5>HU01 Consultar catálogo de álbumes</td>
+            <td rowspan=5><a href="https://github.com/leojim06/vinilos-movil-android/milestone/1" target="_blank">Sprint-1</a></td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/leojim06/vinilos-movil-android/issues/15" target="_blank">Implementación pantalla consulta listar álbumes</a></td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/leojim06/vinilos-movil-android/issues/14" target="_blank">Integración con servicio REST Obtener Álbums</a></td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/leojim06/vinilos-movil-android/issues/13" target="_blank">Refinamiento de tarea, revisión e integración a rama develop</a></td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/leojim06/vinilos-movil-android/issues/12" target="_blank">Pruebas en diferentes versiones de dispositivos y APIs de Android.</a></td>
+        </tr>
+    </tbody>
+</table>
 
 ## Diseño de UX/UI
 https://share.proto.io/GYB4Q2/
