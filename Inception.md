@@ -36,4 +36,6 @@ El listado general de tareas, se encuentra como Issues en el repositorio
 https://share.proto.io/GYB4Q2/
 
 ## Reuniones de equipo
-Reunión de planeación: https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/ER_ui5MRSJhPhVIE3AAylDUBUqJ8QtgHRsI2y_yApaNA6w?e=bJPjHL
+Reunión de planeación semana 1: https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/ER_ui5MRSJhPhVIE3AAylDUBUqJ8QtgHRsI2y_yApaNA6w?e=bJPjHL
+
+Reunión de planeación semana 2: https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EXJknmXuPVBOoe_sJJhv32cBiiUYpoPi7jPAQ01hjtAKKA?e=NcSnxY
