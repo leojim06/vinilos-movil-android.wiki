@@ -13,7 +13,9 @@
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 
 ## Backlog del producto
-Los puntos de Historia de Usuario manejan la serie Fiboncci
+Los puntos de Historia de Usuario se manejo atreves del Planning Poker, que es una técnica para calcular una estimación basada en el consenso.
+
+https://uniandes-my.sharepoint.com/:i:/r/personal/h_arias_uniandes_edu_co/Documents/ingenieria-de-software-para-aplicaciones-moviles/PlaningPoker2.png?csf=1&web=1&e=n36aYt
 
 El cálculo de los PHU se realizaron en [este documento](https://github.com/leojim06/vinilos-movil-android/files/7385253/misw-da-calculovelocidad.xlsx)
 
