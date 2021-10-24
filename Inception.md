@@ -16,7 +16,7 @@
 Los puntos de Historia de Usuario se manejo atreves del Planning Poker, que es una técnica para calcular una estimación basada en el consenso.
 
 
-![Esta es una imagen de ejemplo](https://uniandes-my.sharepoint.com/:i:/r/personal/h_arias_uniandes_edu_co/Documents/ingenieria-de-software-para-aplicaciones-moviles/PlaningPoker2.png)
+![Esta es una imagen de ejemplo](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EU-635TPnTZGg8tb1_pspD8B_-9_akNldRtwEP1KzEGYsw?e=AUjBNn)
 
 El cálculo de los PHU se realizaron en [este documento](https://github.com/leojim06/vinilos-movil-android/files/7385253/misw-da-calculovelocidad.xlsx)
 
