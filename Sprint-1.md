@@ -1,5 +1,24 @@
 # Sprint 1
 
+## Productos de la iteración
+- Realizar retrospectiva del sprint de inception
+- APK listo para instalación
+- Repositorio 
+- README
+- Tablero
+- Labels
+- Milestones
+- Issues
+- Wiki
+- GitFow
+- Historias de usuario implementadas
+- Diseño arquitectónico
+- Estrategia de pruebas
+- Artefactos de pruebas
+- Inventario
+- Script/casos de prueba en Espresso
+- Reporte de defectos
+
 ## Historias de usuario
 | Id | Nombre | Resumen |
 |----|--------|---------|
