@@ -24,3 +24,8 @@
 |----|--------|---------|
 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 | HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
+
+
+
+## Retrospectiva
+https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EUU4ZBs7fatBpgSNZlsD_e8BstH7QqfGICPlHOZc7Bp91Q?e=M9Tp6g
