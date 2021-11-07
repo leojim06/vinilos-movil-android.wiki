@@ -25,6 +25,9 @@
 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 | HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
 
+## Diseño arquitectónico HU01/HU02
+https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EV8pp-PR7cdDieNBkKPtqGgBQdpFVHq1_2b0KhCGU-_bLA?e=fxIC1B
+
 ## Estrategia de pruebas
 https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/Ecg1mFHP0FBHlll25R0y8SUBq1Rp_8-ddTXiSi02AK-8qA?e=PQ5rpQ
 
