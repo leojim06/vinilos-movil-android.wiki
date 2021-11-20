@@ -26,3 +26,6 @@ Video de retrospectiva Sprint I [aquí](https://uniandes-my.sharepoint.com/:v:/g
 
 ## Reunión de Planeación Semana 5
 Video de planeación semana 5 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EfbnpoJg8zdLqNo3rROXNW0BtB1Gt4Tnb6nNNChmyynFPw)
+
+## Reunión de Planeación Semana 6
+Video de planeación semana 5 [aquí](https://uniandes-my.sharepoint.com/personal/o_jimenezm_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fo_jimenezm_uniandes_edu_co%2FDocuments%2FGrabaciones%2FReunión%20de%20Seguimiento%20Semana%206-20211118_195414-Grabación%20de%20la%20reunión%2Emp4&parent=%2Fpersonal%2Fo_jimenezm_uniandes_edu_co%2FDocuments%2FGrabaciones)
