@@ -13,7 +13,7 @@ A continuación se agrega el diseño de arquitectura de la aplicación vinilos, 
 URL Diagrama de clases [aquí](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1#G1oGBxa4kILd9AXEu5sAC33n08XUZ0YrLT)
 
 ## Diagrama de contexto
-Diagrama de contexto modificado con los cambios comprometidos para el sprint II [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FContexto%5FSprint%5F1%2Edrawio%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20)
+Diagrama de contexto modificado con los cambios comprometidos para el sprint II [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/ETuV076OUPxEjmlUzyHNsdgBxEYGM2u9OqqdAjwWJPvZow?e=hhVLJf)
 
 ## Modelo de datos
 Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20) y [aquí](https://drive.google.com/file/d/1oGBxa4kILd9AXEu5sAC33n08XUZ0YrLT/edit)
