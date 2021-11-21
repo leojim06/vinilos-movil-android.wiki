@@ -38,6 +38,7 @@ Documento estrategia de pruebas Sprint 2 [aquí](https://uniandes-my.sharepoint.
 
 
 ## Reporte del perfilamiento de la app
+Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EarW1SpHL8VJo_mB_rbzvuIBuz1tqHn0ww6y9rBh8rdp6w?e=Faxdfg)
 
 ## Reunión de Planeación Semana 5
 Video de planeación semana 5 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EfbnpoJg8zdLqNo3rROXNW0BtB1Gt4Tnb6nNNChmyynFPw)
