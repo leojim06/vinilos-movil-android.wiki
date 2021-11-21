@@ -14,6 +14,9 @@ Video de retrospectiva Sprint I [aquí](https://uniandes-my.sharepoint.com/:v:/g
 Como reflexión del sprint 1, encontramos una serie de ítems a tener en cuenta al momento de realizar la estimación de las historias de usuario, como la curva de aprendizaje de las herramientas y el lenguaje, de la misma forma evaluar los escenarios de pruebas que se tienen que aplicar para determinar los tiempos que se tienen que añadir a los tiempos de desarrollo. Además de ello de prever la asignación de tareas con el equipo, lo cual se puedan distribuir de manera equitativa y ver el avance durante las reuniones de seguimiento, las cuales permitan tener una idea de las cosas que faltan por desarrollar y tener claro los ítems claro para la entrega final, además de utilizar la grafica de burndownchart para observar el avance de lo planeado versus lo ejecutado y se pueda tener una idea visual de como esta el avance del sprint. 
 En el sentido de la comunicación, como reflexión surgió; tener dos o 3 medios de comunicación los cuales sirvan como plan de contingencia para abordar el seguimiento y las inquietudes que surjan en el equipo y así poder destrabar los inconvenientes que se tengan. 
 
+## Gráfica de velocidad de la iteración 1
+[aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/Ean-1e1ttQRChxbt2lbUFXIBr8LNdyvJV-AJxDfcWQJ9VQ?e=Qz0XGe)
+
 
 ## Diseño de arquitectura
 A continuación se agrega el diseño de arquitectura de la aplicación vinilos, la cual puede ser consultada en [este link](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EbxkKHbpg4ZJj2bfUpCRzioBjpLywBYerOMQbOShbVS-lQ?e=mlQgJJ) y [este link](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EW5HkACpSqRCt1LQDoVY-Q0BLzn96VpAJyRi0n0vBMhviA?e=DfcRAR)
