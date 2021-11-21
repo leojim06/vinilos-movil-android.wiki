@@ -15,7 +15,7 @@ Como reflexión del sprint 1, encontramos una serie de ítems a tener en cuenta 
 En el sentido de la comunicación, como reflexión surgió; tener dos o 3 medios de comunicación los cuales sirvan como plan de contingencia para abordar el seguimiento y las inquietudes que surjan en el equipo y así poder destrabar los inconvenientes que se tengan. 
 
 ## Gráfica de velocidad de la iteración 1
-[aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/Ean-1e1ttQRChxbt2lbUFXIBr8LNdyvJV-AJxDfcWQJ9VQ?e=Qz0XGe)
+[Aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/Ean-1e1ttQRChxbt2lbUFXIBr8LNdyvJV-AJxDfcWQJ9VQ?e=Qz0XGe)
 
 
 ## Diseño de arquitectura
