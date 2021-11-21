@@ -18,7 +18,7 @@ URL Diagrama de clases [aquí](https://viewer.diagrams.net/?tags=%7B%7D&highligh
 Diagrama de contexto modificado con los cambios comprometidos para el sprint II [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/ETuV076OUPxEjmlUzyHNsdgBxEYGM2u9OqqdAjwWJPvZow?e=hhVLJf)
 
 ## Modelo de datos
-Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20) y [aquí](https://drive.google.com/file/d/1oGBxa4kILd9AXEu5sAC33n08XUZ0YrLT/edit)
+Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20)
 
 ## Estrategia de pruebas
 Documento estrategia de pruebas Sprint 2 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
