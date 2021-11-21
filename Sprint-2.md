@@ -7,6 +7,14 @@
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
 | HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
 
+## Retrospectiva
+Video de retrospectiva Sprint I [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EQixFv1hAWlJkob8J1VzN-IBX462-GbzdtiddvBolULang)
+
+## Reflexión Sprint 1
+Como reflexión del sprint 1, encontramos una serie de ítems a tener en cuenta al momento de realizar la estimación de las historias de usuario, como la curva de aprendizaje de las herramientas y el lenguaje, de la misma forma evaluar los escenarios de pruebas que se tienen que aplicar para determinar los tiempos que se tienen que añadir a los tiempos de desarrollo. Además de ello de prever la asignación de tareas con el equipo, lo cual se puedan distribuir de manera equitativa y ver el avance durante las reuniones de seguimiento, las cuales permitan tener una idea de las cosas que faltan por desarrollar y tener claro los ítems claro para la entrega final, además de utilizar la grafica de burndownchart para observar el avance de lo planeado versus lo ejecutado y se pueda tener una idea visual de como esta el avance del sprint. 
+En el sentido de la comunicación, como reflexión surgió; tener dos o 3 medios de comunicación los cuales sirvan como plan de contingencia para abordar el seguimiento y las inquietudes que surjan en el equipo y así poder destrabar los inconvenientes que se tengan. 
+
+
 ## Diseño de arquitectura
 A continuación se agrega el diseño de arquitectura de la aplicación vinilos, la cual puede ser consultada en [este link](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EbxkKHbpg4ZJj2bfUpCRzioBjpLywBYerOMQbOShbVS-lQ?e=mlQgJJ) y [este link](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/EW5HkACpSqRCt1LQDoVY-Q0BLzn96VpAJyRi0n0vBMhviA?e=DfcRAR)
 
@@ -23,8 +31,6 @@ Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https
 ## Estrategia de pruebas
 Documento estrategia de pruebas Sprint 2 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
 
-## Retrospectiva
-Video de retrospectiva Sprint I [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EQixFv1hAWlJkob8J1VzN-IBX462-GbzdtiddvBolULang)
 
 ## Reunión de Planeación Semana 5
 Video de planeación semana 5 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EfbnpoJg8zdLqNo3rROXNW0BtB1Gt4Tnb6nNNChmyynFPw)
