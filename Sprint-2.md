@@ -7,6 +7,9 @@
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
 | HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |
 
+## Apk V2.0
+Descargar [aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/h_arias_uniandes_edu_co/ErS4RK7-x4dNo03qYywxU4kBkVYdNwWx_9XyNhFLwVe6wQ?e=mu9EVs)
+
 ## Retrospectiva
 Video de retrospectiva Sprint I [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EQixFv1hAWlJkob8J1VzN-IBX462-GbzdtiddvBolULang)
 
@@ -15,7 +18,7 @@ Como reflexión del sprint 1, encontramos una serie de ítems a tener en cuenta 
 En el sentido de la comunicación, como reflexión surgió; tener dos o 3 medios de comunicación los cuales sirvan como plan de contingencia para abordar el seguimiento y las inquietudes que surjan en el equipo y así poder destrabar los inconvenientes que se tengan. 
 
 ## Gráfica de velocidad de la iteración 1
-Imagen [quí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/Ean-1e1ttQRChxbt2lbUFXIBr8LNdyvJV-AJxDfcWQJ9VQ?e=Qz0XGe)
+Imagen [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/Ean-1e1ttQRChxbt2lbUFXIBr8LNdyvJV-AJxDfcWQJ9VQ?e=Qz0XGe)
 
 
 ## Diseño de arquitectura
