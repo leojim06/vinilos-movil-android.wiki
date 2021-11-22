@@ -35,7 +35,7 @@ Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https
 Documento estrategia de pruebas Sprint 2 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
 
 ## Detalle de las micro-optimizaciones realizadas
-
+Documento [quí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/Ef80lWwtdMNMoy2rXi1CZu0B0J8UXDWr4IzXrfdhm2ddQw?e=faH8XI)
 
 ## Reporte del perfilamiento de la app
 Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EarW1SpHL8VJo_mB_rbzvuIBuz1tqHn0ww6y9rBh8rdp6w?e=Faxdfg)
