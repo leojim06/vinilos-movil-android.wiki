@@ -30,13 +30,13 @@ URL Diagrama de clases [aquí](https://viewer.diagrams.net/?tags=%7B%7D&highligh
 
 
 ## Diagrama de contexto
-Diagrama de contexto modificado con los cambios comprometidos para el sprint II [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/ETuV076OUPxEjmlUzyHNsdgBxEYGM2u9OqqdAjwWJPvZow?e=hhVLJf)
+Diagrama de contexto modificado con los cambios comprometidos para el sprint 3 [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/h_arias_uniandes_edu_co/ETuV076OUPxEjmlUzyHNsdgBxEYGM2u9OqqdAjwWJPvZow?e=hhVLJf)
 
 ## Modelo de datos
-Modelo de datos con las entidades adicionadas durante el sprint II [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20)
+Modelo de datos con las entidades adicionadas durante el sprint 3 [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20)
 
 ## Estrategia de pruebas
-Documento estrategia de pruebas Sprint 2 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
+Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
 
 ## Detalle de las micro-optimizaciones realizadas
 Documento [quí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/Ef80lWwtdMNMoy2rXi1CZu0B0J8UXDWr4IzXrfdhm2ddQw?e=faH8XI)
@@ -44,8 +44,8 @@ Documento [quí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_unian
 ## Reporte del perfilamiento de la app
 Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EarW1SpHL8VJo_mB_rbzvuIBuz1tqHn0ww6y9rBh8rdp6w?e=Faxdfg)
 
-## Reunión de Planeación Semana 5
-Video de planeación semana 5 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EfbnpoJg8zdLqNo3rROXNW0BtB1Gt4Tnb6nNNChmyynFPw)
+## Reunión de Planeación Semana 7
+Video de planeación semana 7  [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EQgrKF3FKoRGgZPOuChXvxwBJAr7nwfUjXdsNqkFGzaclQ?e=7I7KNk)
 
-## Reunión de Planeación Semana 6
-Video de planeación semana 6 [aquí](https://uniandes-my.sharepoint.com/personal/o_jimenezm_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fo_jimenezm_uniandes_edu_co%2FDocuments%2FGrabaciones%2FReunión%20de%20Seguimiento%20Semana%206-20211118_195414-Grabación%20de%20la%20reunión%2Emp4&parent=%2Fpersonal%2Fo_jimenezm_uniandes_edu_co%2FDocuments%2FGrabaciones)
+## Reunión de Planeación Semana 8
+Video de planeación semana 8 [aquí]()
