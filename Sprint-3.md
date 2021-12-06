@@ -48,4 +48,4 @@ Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_unia
 Video de planeación semana 7  [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EQgrKF3FKoRGgZPOuChXvxwBJAr7nwfUjXdsNqkFGzaclQ?e=7I7KNk)
 
 ## Reunión de Planeación Semana 8
-Video de planeación semana 8 [aquí]()
+Video de planeación semana 8 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EXet8dIc-RNNohMHGmMZSfoBp79kCmp_H-6Kp9-PK4pLGQ?e=xh6SVh)
