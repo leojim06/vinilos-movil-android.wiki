@@ -32,7 +32,7 @@ Diagrama de contexto modificado con los cambios comprometidos para el sprint 3 [
 Modelo de datos con las entidades adicionadas durante el sprint 3 [aquí](https://uniandes-my.sharepoint.com/personal/h_arias_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20%2FModelo%5FDatos%2Epng&parent=%2Fpersonal%2Fh%5Farias%5Funiandes%5Fedu%5Fco%2FDocuments%2Fingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmoviles%2FGrupo%5F20)
 
 ## Estrategia de pruebas
-Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.com/:w:/r/personal/h_arias_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BCCA8FD81-D0BB-4440-9BC9-6B28BAE61F34%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
+Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/EfPj8Fsaz4NGhIuA0fwOPRgB3dnVHnIk4ldA7UFi4SwYMQ?e=cGYsxA)
 
 ## Detalle de las micro-optimizaciones realizadas
 Documento [Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EWIRucT6t8hKhAowT5632EgB843goBDmwZujnnQCwTmtAw?e=eRZMvj)
