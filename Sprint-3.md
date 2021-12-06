@@ -35,7 +35,7 @@ Modelo de datos con las entidades adicionadas durante el sprint 3 [aquí](https:
 Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/EfPj8Fsaz4NGhIuA0fwOPRgB3dnVHnIk4ldA7UFi4SwYMQ?e=cGYsxA)
 
 ## Detalle de las micro-optimizaciones realizadas
-Documento [Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EWIRucT6t8hKhAowT5632EgB843goBDmwZujnnQCwTmtAw?e=eRZMvj)
+Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EWIRucT6t8hKhAowT5632EgB843goBDmwZujnnQCwTmtAw?e=eRZMvj)
 
 ## Reporte del perfilamiento de la app
 Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EVBnP-eUviJHqSPCJzujgi8BKAR6pDDHsvjlmlswlv_yQA?e=M4MFDQ)
