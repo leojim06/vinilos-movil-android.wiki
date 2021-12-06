@@ -42,7 +42,7 @@ Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.
 Documento [quí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/Ef80lWwtdMNMoy2rXi1CZu0B0J8UXDWr4IzXrfdhm2ddQw?e=faH8XI)
 
 ## Reporte del perfilamiento de la app
-Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EarW1SpHL8VJo_mB_rbzvuIBuz1tqHn0ww6y9rBh8rdp6w?e=Faxdfg)
+Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EVBnP-eUviJHqSPCJzujgi8BKAR6pDDHsvjlmlswlv_yQA?e=M4MFDQ)
 
 ## Análisis de accesibilidad
 Documento [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/EVKSxSikJ9FPhbOigFcHvJEBe3gj0-tMqbGPxteSptxN2g?e=3NeQmu)
