@@ -36,7 +36,7 @@ Documento estrategia de pruebas Sprint 3 [aquí](https://uniandes-my.sharepoint.
 
 ## Aplicación de buenas prácticas
 #### Evitar ANRs 
-Se incluyo el manejo de coroutines, lo cual nos permite tener nuestros servicios de forma asincrónica, logrando no tener bloqueos en nuestra aplicación en la carga de datos por parte de backend o lentitudes que puede tener el mismo. A si mismo como el Maneje todos los errores de API en un solo lugar de una mejor manera y Cree interfaces para las clases donde sea necesario.
+Se incluyo el manejo de coroutines, lo cual nos permite tener nuestros servicios de forma asincrónica, logrando no tener bloqueos en nuestra aplicación en la carga de datos por parte de backend o lentitudes que puede tener el mismo. A si mismo como el Manejo de todos los errores de API en un solo lugar de una mejor manera y Crear interfaces para las clases donde sea necesario.
 Por ejemplo : la función getAlbums de la clase MainRepository es una función de suspensión y, por lo tanto, solo una vez que se completa la llamada de red (que se ejecuta en otro hilo, en este caso, el hilo de Dispatchers.IO) (éxito o error), la corrutina se reanuda emitiendo el valor respectivo que se obtiene de la llamada a la red.
 #### Accesibilidad
 Para las buenas prácticas de accesibilidad, dado el reporte recibido por Accessibility Scanner, se realizaron ajustes sobre el contraste de colores, que se tenían sobre algunos elementos como la barra superior, el texto del input de búsqueda y de label descriptivo que aparecían en las tarjetas de los listados lo cual no se leía de forma rápida por el balance de blancos que se tiene.
