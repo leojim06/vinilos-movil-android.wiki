@@ -44,6 +44,12 @@ Documento [quí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_unian
 ## Reporte del perfilamiento de la app
 Documento [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/h_arias_uniandes_edu_co/EarW1SpHL8VJo_mB_rbzvuIBuz1tqHn0ww6y9rBh8rdp6w?e=Faxdfg)
 
+## Análisis de accesibilidad
+Documento [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/EVKSxSikJ9FPhbOigFcHvJEBe3gj0-tMqbGPxteSptxN2g?e=3NeQmu)
+
+## Análisis de Reporte de pruebas Firebase Test Lab
+Documento [aquí](https://uniandes-my.sharepoint.com/:w:/g/personal/h_arias_uniandes_edu_co/EQtY8s1CTmRMsUITCSDNr6wBT0F1dYvXkZEWygwd6Wm0oA?e=PYZWOx)
+
 ## Reunión de Planeación Semana 7
 Video de planeación semana 7  [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/o_jimenezm_uniandes_edu_co/EQgrKF3FKoRGgZPOuChXvxwBJAr7nwfUjXdsNqkFGzaclQ?e=7I7KNk)
 
