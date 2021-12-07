@@ -8,7 +8,7 @@
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |
 
 ## Apk V3.0
-Descargar [aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/h_arias_uniandes_edu_co/ErS4RK7-x4dNo03qYywxU4kBkVYdNwWx_9XyNhFLwVe6wQ?e=mu9EVs)
+Descargar [aquí](https://uniandes-my.sharepoint.com/:f:/g/personal/h_arias_uniandes_edu_co/Egow1KyNgXhPld8Mqnpm53gBRdEVB5YOZmJxW8M7_W0yYw?e=ZE276u)
 
 ## Retrospectiva
 Video de retrospectiva Sprint 2 [aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/h_arias_uniandes_edu_co/EZU4V9tnRpBHu9MvIjMreBIBNVagid174ECsZo8zrqr9PA?e=xI7U3c)
